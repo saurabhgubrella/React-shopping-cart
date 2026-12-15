@@ -1,0 +1,150 @@
+.todo-table-card {
+  width: min(100% - 32px, 1100px);
+  margin: 32px auto;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  color: #1e293b;
+  text-align: left;
+}
+
+.todo-table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 28px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.todo-table-heading h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.todo-table-heading p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.todo-table-count {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.todo-table-scroll {
+  overflow-x: auto;
+}
+
+.todo-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.todo-table th,
+.todo-table td {
+  padding: 15px 20px;
+  border-bottom: 1px solid #eef2f7;
+  text-align: left;
+}
+
+.todo-table th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.todo-table td {
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.todo-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.todo-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.todo-table .todo-table-name {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.todo-table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.todo-table-button {
+  padding: 7px 11px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.todo-table-button-edit {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.todo-table-button-edit:hover {
+  background: #dbeafe;
+}
+
+.todo-table-button-delete {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.todo-table-button-delete:hover {
+  background: #fee2e2;
+}
+
+.todo-table-button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.todo-table-empty {
+  padding: 36px 24px;
+  color: #64748b;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .todo-table-card {
+    width: calc(100% - 20px);
+    margin: 20px auto;
+    border-radius: 12px;
+  }
+
+  .todo-table-heading {
+    padding: 20px;
+  }
+
+  .todo-table th,
+  .todo-table td {
+    padding: 13px 15px;
+  }
+}
